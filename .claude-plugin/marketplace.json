@@ -1,0 +1,8 @@
+{
+  "name": "atlas-creative-seller",
+  "owner": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
+  "metadata": { "description": "Tools for digital product sellers, by Atlas Creative." },
+  "plugins": [
+    { "name": "seller-ops", "source": "./", "description": "Listings, store sync, sales pulse and launch kits for digital product sellers.", "version": "0.1.0" }
+  ]
+}

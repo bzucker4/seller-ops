@@ -1,0 +1,23 @@
+{
+  "product": "Moon Phase Journal",
+  "listings": {
+    "etsy": {
+      "title": "Moon Phase Journal Printable, Lunar Cycle Planner PDF, Monthly Reflection Pages, Digital Download",
+      "tags": ["moon journal", "lunar planner", "moon phase printable", "reflection journal", "monthly planner pdf", "full moon ritual", "new moon intentions", "printable journal", "self care planner", "witchy planner", "astrology journal", "goal setting pages", "mindful journal"],
+      "description": "A 40 page printable journal that follows the moon through each month. Each phase has a prompt page, a short reflection page and a habit tracker. Delivered as one US Letter PDF and one A4 PDF. Print at home or use in a note app. This is a reflection tool, not therapy and not a prediction. No physical item will ship."
+    },
+    "gumroad": {
+      "name": "Moon Phase Journal (Printable PDF)",
+      "summary": "40 pages of moon phase prompts, reflections and trackers.",
+      "tags": ["moon-journal", "printable", "planner"],
+      "description": "A 40 page printable journal that follows the moon through each month. Each phase has a prompt page, a short reflection page and a habit tracker. You get a US Letter PDF and an A4 PDF. It is a reflection tool, not therapy, and there are no guaranteed results.",
+      "receipt_message": "Thanks for buying. Your PDFs are below."
+    },
+    "shopify": {
+      "title": "Moon Phase Journal, Printable PDF",
+      "seo_title": "Moon Phase Journal Printable PDF",
+      "seo_description": "A 40 page printable moon phase journal with prompts, reflections and trackers.",
+      "description": "A 40 page printable journal that follows the moon through each month, with prompt pages, reflection pages and a habit tracker for every phase. Includes US Letter and A4 PDFs for printing at home."
+    }
+  }
+}

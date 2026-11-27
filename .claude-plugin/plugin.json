@@ -1,0 +1,10 @@
+{
+  "name": "seller-ops",
+  "version": "0.1.0",
+  "description": "Run a digital product store with Claude: write and check listings for Etsy, Gumroad, Shopify and Payhip, audit and sync listings across stores, get a weekly sales pulse, and build launch posts.",
+  "author": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
+  "homepage": "https://atlascreative0.gumroad.com",
+  "repository": "https://github.com/bzucker4/seller-ops",
+  "license": "MIT",
+  "keywords": ["etsy", "gumroad", "shopify", "payhip", "digital products", "listings", "ecommerce", "sales"]
+}
