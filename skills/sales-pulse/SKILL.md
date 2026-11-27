@@ -17,13 +17,7 @@ Write everything into `sales.json` (format in `references/listing-format.md`). U
 
 ## Steps
 
-1. Run the summary:
-
-   ```bash
-   python3 "${CLAUDE_PLUGIN_ROOT}/scripts/sales_pulse.py" sales.json --days 7 --md sales-pulse.md
-   ```
-
-   Pre-totaled rows feed the revenue table; dated rows feed the stalled list. If you only have one kind, say which part of the report is missing.
+1. Work out the summary as described under "Working out the pulse" in `references/listing-format.md` and save it as `sales-pulse.md`. Pre-totaled rows feed the revenue table; dated rows feed the stalled list. If you only have one kind, say which part of the report is missing.
 2. Add a short "What to do this week" section to `sales-pulse.md`: one action for the biggest drop or a stalled product (usually run the listing-audit skill on it), and one for the best seller (a bundle, an upsell or a launch post).
 3. Reply with the headline revenue and change, the top product, anything stalled, and the one action you would take first.
 

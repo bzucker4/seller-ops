@@ -1,6 +1,6 @@
 # Platform limits and habits
 
-`scripts/check_listing.py` enforces the hard limits below. Re-check them when a platform changes its rules; the date each was last confirmed is noted.
+`references/listing-checks.md` applies the hard limits below. Re-check them when a platform changes its rules; the date each was last confirmed is noted.
 
 ## Etsy (confirmed November 2026)
 
@@ -27,12 +27,12 @@
 
 ## Payhip
 
-No published hard limits that the checker enforces. The checker still applies the wording rules (claims, em dashes, placeholders, trademarks) and the thin-description warning.
+No published hard limits to enforce. The checks still apply the wording rules (claims, em dashes, placeholders, trademarks) and the thin-description warning.
 
 ## Rules on every platform
 
 - No income or earnings claims, guaranteed outcomes, or medical and therapy claims. Honest disclaimers ("not therapy", "no guaranteed results", "money-back guarantee") are fine.
 - No fake scarcity on digital downloads ("only 3 left") and no review or ranking claims that are not true and current.
-- No trademarked names as keywords (characters, franchises, celebrities, designer brands) unless the seller holds a license. Add your own watch terms in a text file and pass it with `--trademarks`.
+- No trademarked names as keywords (characters, franchises, celebrities, designer brands) unless the seller holds a license. Add your own watch terms to `seller-profile.md`.
 - No em dashes.
 - Never ship a listing with a `[CONFIRM: ...]` placeholder still in it.

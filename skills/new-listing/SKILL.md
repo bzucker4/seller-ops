@@ -16,15 +16,9 @@ Turn one digital product into checked listings for the stores the user sells on.
 ## Steps
 
 1. Draft one listing per store and save them together as `listing.json` in the working folder, in the format in `references/listing-format.md`. Write each store's version for that store: Etsy titles lead with the search phrase and use all 13 tags; Gumroad gets a short summary and up to 10 tags; Shopify gets an SEO title and SEO description.
-2. Run the checker and fix every error, then rerun until it passes:
-
-   ```bash
-   python3 "${CLAUDE_PLUGIN_ROOT}/scripts/check_listing.py" listing.json --md listing-check.md
-   ```
-
-   If `CLAUDE_PLUGIN_ROOT` is not set, the script is in the `scripts` folder at the root of this plugin. It needs only Python 3.9 or newer.
+2. Check every listing against `references/listing-checks.md` and save the report as `listing-check.md`. Fix every error and check again until none are left.
 3. Show the user each store's listing in paste-ready form, plus an image brief for the main photo or cover, and three alternative titles.
-4. Report the checker result in one line, the warnings you chose to keep and why, and any facts you left as `[CONFIRM: ...]`.
+4. Report the check result in one line, the warnings you chose to keep and why, and any facts you left as `[CONFIRM: ...]`.
 
 ## Publishing
 
@@ -36,4 +30,4 @@ Only on request. If the user asks you to create or update the product in a conne
 - No income claims, guaranteed outcomes, medical or therapy claims, fake scarcity or fake reviews.
 - Say what the product is not where it matters: not therapy, not a prediction, not a physical item.
 - Do not copy another seller's text. Do not use trademarked names as keywords.
-- The checker covers limits and wording. It cannot tell whether keywords will rank, so say that if the user asks.
+- The checks cover limits and wording. It cannot tell whether keywords will rank, so say that if the user asks.

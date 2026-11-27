@@ -17,13 +17,8 @@ Skip bundles unless the user asks for them. Ask which stores every product shoul
 
 ## Steps
 
-1. Run the comparison:
-
-   ```bash
-   python3 "${CLAUDE_PLUGIN_ROOT}/scripts/compare_catalog.py" catalog.json --platforms gumroad,etsy --md sync-report.md
-   ```
-
-2. Check the matches. The script pairs products by name. If two different products were paired, or one product was not paired because its names differ a lot, set the same `"group"` value on the right entries and rerun.
+1. Match products across stores and flag drift, following "Matching products across stores" and "Drift to flag" in `references/listing-format.md`. Save the result as `sync-report.md`: the number of products and how many are in sync, then one section per product that needs attention, listing where it is sold and each problem.
+2. Check the matches. If two different products were paired, or one product was not paired because its names differ a lot, set the same `"group"` value on the right entries and redo the comparison.
 3. Report: how many products are in sync, then each problem with the fix. For a price difference, ask which price is right rather than picking one; a different price on Etsy can be deliberate because of its fees.
 
 ## Making changes

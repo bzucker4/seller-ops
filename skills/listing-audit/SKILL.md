@@ -14,13 +14,8 @@ description: Audit existing digital product listings for platform limit errors, 
 ## Steps
 
 1. Convert each product into the `listing.json` format in `references/listing-format.md`. For a store audit, write one file per product into a `listing-audit/` folder.
-2. Run the checker on each file:
-
-   ```bash
-   python3 "${CLAUDE_PLUGIN_ROOT}/scripts/check_listing.py" listing-audit/<product>.json --json listing-audit/<product>.result.json
-   ```
-
-3. Add the review the script cannot do, for each listing:
+2. Check each file against `references/listing-checks.md` and note every error and warning.
+3. Add the review the checks cannot do, for each listing:
    - Does the first line of the title and description say what the product is and who it is for?
    - Are the format, file types, page or item count and delivery method stated?
    - Do the tags cover different searches, or repeat each other and the title?

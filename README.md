@@ -12,14 +12,14 @@ A Claude plugin for people who sell digital products (templates, printables, ebo
 
 You can also just ask, for example "write an Etsy and Gumroad listing for this planner" or "how did sales go this week?"
 
-## What the listing checker catches
+## What the listing checks catch
 
 - Etsy: titles over 140 characters, more than 13 tags, tags over 20 characters, tags with characters Etsy rejects, duplicate tags, unused tag slots, keyword-stuffed or all-caps titles.
 - Gumroad: more than 10 tags, tags outside 2 to 20 characters, receipt message over 500 characters, receipt button over 26.
 - Shopify: titles over 255 characters, SEO title over 70, SEO description over 320.
 - Every store: income claims, guaranteed outcomes, medical or therapy claims, fake scarcity on downloads, unverifiable review claims, trademarked names, em dashes, thin descriptions and unfilled `[CONFIRM: ...]` placeholders. Honest disclaimers like "not therapy" or "money-back guarantee" pass.
 
-Limits and their sources are in `references/platforms.md`.
+The full rules are in `references/listing-checks.md`; limits and their sources are in `references/platforms.md`.
 
 ## Connecting your stores
 
@@ -30,30 +30,13 @@ Optional: put a `seller-profile.md` in your working folder with your brand voice
 
 ## Privacy
 
-The scripts run locally, use only the Python standard library and make no network requests. Store data comes only through connectors you have connected, and it stays in your working folder.
-
-## Run the scripts yourself
-
-```bash
-python3 scripts/check_listing.py listing.json --md listing-check.md   # exit 2 if any error
-python3 scripts/compare_catalog.py catalog.json --platforms gumroad,etsy
-python3 scripts/sales_pulse.py sales.json --days 7
-```
-
-File formats: `references/listing-format.md`.
+The plugin is instructions only: it ships no code and makes no network requests of its own. Store data comes only through connectors you have connected, and it stays in your working folder.
 
 ## Install
 
 ```
 /plugin marketplace add bzucker4/seller-ops
 /plugin install seller-ops@atlas-creative-seller
-```
-
-## Development
-
-```bash
-pip install pytest
-pytest tests/
 ```
 
 ## License
