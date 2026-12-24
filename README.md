@@ -26,6 +26,10 @@ Ask in your own words, for example "write an Etsy and Gumroad listing for this p
 
 An optional seller profile file can hold your brand voice, words to avoid, standard disclaimers and the stores you sell on. Every skill reads it before writing.
 
+## Works well with
+
+**Buyer Reply Kit**, also by Atlas Creative, drafts replies to buyer messages, refund decisions and review responses. Find it by name in the Claude directory.
+
 ## Privacy
 
 Seller Ops contains written instructions only. It has no server, analytics or telemetry, and sends nothing to Atlas Creative. Store data comes only through your own store connectors or the files you share, and working files stay in your folder.
