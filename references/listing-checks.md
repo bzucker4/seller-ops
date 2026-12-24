@@ -2,7 +2,7 @@
 
 The checks every skill in this plugin runs on listing text before showing it to the user. Apply all of them, to every text field of every listing (title, summary, description, tags, SEO fields, receipt text, alt titles, image brief), and to launch posts and emails for the wording rules.
 
-Count characters exactly. If you can run code in this session, count lengths with it rather than by eye; otherwise count carefully and say the counts are by hand.
+Count characters exactly. If a calculation tool is available, count lengths with it rather than by eye; otherwise count carefully and say the counts are by hand.
 
 Each finding has a level:
 
@@ -45,7 +45,7 @@ Skip DESC-THIN for short launch posts and emails.
 | CLAIM-GUARANTEE | error | Guaranteed outcomes: "guarantee", "guaranteed", "guarantees". A money-back or refund guarantee is fine. |
 | CLAIM-HEALTH | error | Medical or therapy claims: cures, heals, treats, reverses, clinically proven or doctor-approved, near anxiety, depression, trauma, PTSD, ADHD, insomnia, disease, illness, pain, cancer or a disorder; "is therapy"; "replaces therapy, a therapist or your doctor". |
 | CLAIM-PREDICT | warn | Promises about the future: "will manifest", "will attract", "will bring you", "will change your life", "guaranteed to manifest". |
-| URGENCY | warn | Scarcity a download cannot have: "only 3 left", "only 5 copies remaining", selling fast, almost sold out, last chance. A real end date on a real discount is fine. |
+| URGENCY | warn | Scarcity a digital product cannot have: "only 3 left", "only 5 copies remaining", selling fast, almost sold out, last chance. A real end date on a real discount is fine. |
 | SOCIAL-PROOF | warn | Review or ranking claims: "#1", best seller, "2,000 happy customers", "500 sales", 5-star. Keep only if true and current. |
 | TRADEMARK | warn | A trademarked name used as a word on its own: disney, marvel, pokemon, harry potter, hogwarts, star wars, taylor swift, nintendo, barbie, lego, hello kitty, nfl, nba, mlb, louis vuitton, chanel, gucci, plus any watch terms in `seller-profile.md`. Remove unless the seller is licensed. |
 

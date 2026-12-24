@@ -8,7 +8,7 @@ A Claude plugin for people who sell digital products (templates, printables, ebo
 | `/listing-audit` | Reviews your existing listings, flags errors and risky wording, and ranks the fixes with replacement text. |
 | `/sync-listings` | Compares the same products across stores and flags price differences, name drift, unpublished copies and products missing from a store. |
 | `/sales-pulse` | A weekly sales summary: revenue against the previous week, top products, stalled products and one action for the week. |
-| `/launch-kit` | Hook lines, posts for each channel, a launch email, an optional discount code and a launch day checklist. |
+| `/launch-kit` | Opening lines, posts for each channel, a launch email, an optional discount code and a launch day checklist. |
 
 You can also just ask, for example "write an Etsy and Gumroad listing for this planner" or "how did sales go this week?"
 
@@ -17,7 +17,7 @@ You can also just ask, for example "write an Etsy and Gumroad listing for this p
 - Etsy: titles over 140 characters, more than 13 tags, tags over 20 characters, tags with characters Etsy rejects, duplicate tags, unused tag slots, keyword-stuffed or all-caps titles.
 - Gumroad: more than 10 tags, tags outside 2 to 20 characters, receipt message over 500 characters, receipt button over 26.
 - Shopify: titles over 255 characters, SEO title over 70, SEO description over 320.
-- Every store: income claims, guaranteed outcomes, medical or therapy claims, fake scarcity on downloads, unverifiable review claims, trademarked names, em dashes, thin descriptions and unfilled `[CONFIRM: ...]` placeholders. Honest disclaimers like "not therapy" or "money-back guarantee" pass.
+- Every store: income claims, guaranteed outcomes, medical or therapy claims, fake scarcity on digital products, unverifiable review claims, trademarked names, em dashes, thin descriptions and unfilled `[CONFIRM: ...]` placeholders. Honest disclaimers like "not therapy" or "money-back guarantee" pass.
 
 The full rules are in `references/listing-checks.md`; limits and their sources are in `references/platforms.md`.
 
@@ -31,13 +31,6 @@ Optional: put a `seller-profile.md` in your working folder with your brand voice
 ## Privacy
 
 The plugin is instructions only: it ships no code and makes no network requests of its own. Store data comes only through connectors you have connected, and it stays in your working folder.
-
-## Install
-
-```
-/plugin marketplace add bzucker4/seller-ops
-/plugin install seller-ops@atlas-creative-seller
-```
 
 ## License
 

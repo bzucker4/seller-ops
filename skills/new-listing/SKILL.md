@@ -9,7 +9,7 @@ Turn one digital product into checked listings for the stores the user sells on.
 
 ## Before writing
 
-1. Read `seller-profile.md` in the working folder if it exists, and follow its voice, banned words and disclaimers. If the user has a brand voice skill installed, follow that too.
+1. Read `seller-profile.md` in the working folder if it exists, and follow its voice, banned words and disclaimers. If the user has a brand voice skill, follow that too.
 2. Gather the product facts from the conversation or the files the user points to: what it is, format and file types, page or item count, what is included, price, who it is for, and which stores. Ask once for anything missing that a buyer needs. Never invent counts, features, reviews or results.
 3. Read `references/platforms.md` (in this plugin's folder) for the limits and habits of each target store.
 

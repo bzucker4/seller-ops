@@ -33,7 +33,7 @@ Include only the platforms the user sells on. Extra keys (price, image_brief, al
 
 ### Matching products across stores
 
-- Compare names in lower case, ignoring punctuation and the words "digital download", "instant download", "printable", and "(pdf)" or "(template)".
+- Compare names in lower case, ignoring punctuation and generic format or delivery words (digital, instant, printable, pdf, template).
 - Two products match when their names are close after that (the same product with small wording changes).
 - At most one product per store in a match.
 - Names that differ by an edition word never match: free, lite, pro, premium, basic, starter, deluxe, bundle, plus, mini, full, or a number.
@@ -73,7 +73,7 @@ Use one currency. Convert before mixing stores that pay out in different currenc
 - Biggest gain and biggest drop by change in revenue.
 - **Stalled:** products whose last dated sale was 30 or more days ago.
 
-If you can run code in this session, do the sums with it. Show amounts with two decimals.
+If a calculation tool is available, do the sums with it. Show amounts with two decimals.
 
 ## seller-profile.md (optional, in the working folder)
 

@@ -32,7 +32,7 @@ No published hard limits to enforce. The checks still apply the wording rules (c
 ## Rules on every platform
 
 - No income or earnings claims, guaranteed outcomes, or medical and therapy claims. Honest disclaimers ("not therapy", "no guaranteed results", "money-back guarantee") are fine.
-- No fake scarcity on digital downloads ("only 3 left") and no review or ranking claims that are not true and current.
+- No fake scarcity on digital products ("only 3 left") and no review or ranking claims that are not true and current.
 - No trademarked names as keywords (characters, franchises, celebrities, designer brands) unless the seller holds a license. Add your own watch terms to `seller-profile.md`.
 - No em dashes.
 - Never ship a listing with a `[CONFIRM: ...]` placeholder still in it.

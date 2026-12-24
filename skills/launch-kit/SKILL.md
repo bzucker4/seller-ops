@@ -7,7 +7,7 @@ description: Launch content for one digital product, with short social posts, a 
 
 ## Before writing
 
-1. Read `seller-profile.md` in the working folder if it exists, and any brand voice skill the user has installed.
+1. Read `seller-profile.md` in the working folder if it exists, and any brand voice skill the user has.
 2. Get the product facts: name, what it is, who it is for, price, store link, launch date, and whether there is an offer. Use the live product if a store is connected (Gumroad `get_product`). Never invent reviews, buyer counts or results.
 3. Ask which channels the user posts on if you do not know. Default to Threads, Instagram, TikTok and one email.
 
@@ -15,7 +15,7 @@ description: Launch content for one digital product, with short social posts, a 
 
 Save everything in `launch-kit.md`:
 
-1. **Hook lines:** five short opening lines that name the problem or the result, without hype.
+1. **Opening lines:** five short opening lines that name the problem or the result, without hype.
 2. **Posts:** one per channel, sized for it. Threads and Instagram captions under 500 characters with the link or "link in bio"; a TikTok script of 20 to 40 seconds with on-screen text and a shot list; an X or Bluesky post under 280 characters if asked.
 3. **Launch email:** subject line, preview text and a body of under 200 words with one link.
 4. **Offer (optional):** if the user wants a launch discount, propose a code, the amount, an end date and which product it covers.
@@ -29,5 +29,5 @@ Create a code only when the user confirms the exact code, amount, end date and p
 
 ## Rules
 
-- No em dashes, income claims, guaranteed results, fake scarcity ("only 3 left" on a download) or invented social proof.
+- No em dashes, income claims, guaranteed results, fake scarcity ("only 3 left" on a digital product) or invented social proof.
 - A real deadline on a real discount is fine; say the date.
