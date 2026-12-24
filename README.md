@@ -1,6 +1,6 @@
 # Seller Ops
 
-A Claude plugin for people who sell digital products (templates, printables, ebooks, courses, presets) on Etsy, Gumroad, Shopify and Payhip.
+Listing, sales and launch help for people who sell digital products (templates, printables, ebooks, courses, presets) on Etsy, Gumroad, Shopify and Payhip.
 
 | Skill | What it does |
 |---|---|
@@ -21,14 +21,14 @@ Ask in your own words, for example "write an Etsy and Gumroad listing for this p
 
 ## How it works with each store
 
-- **Gumroad and Shopify:** with your store's Claude connector, the plugin reads products and sales. It only changes anything (product text, a discount code) after you confirm the exact change.
-- **Etsy and Payhip:** the plugin works from a CSV export or pasted listing text, and gives you exact values to paste back.
+- **Gumroad and Shopify:** with your store's connector, Seller Ops reads products and sales. It only changes anything (product text, a discount code) after you confirm the exact change.
+- **Etsy and Payhip:** Seller Ops works from a CSV export or pasted listing text, and gives you exact values to paste back.
 
 An optional seller profile file can hold your brand voice, words to avoid, standard disclaimers and the stores you sell on. Every skill reads it before writing.
 
 ## Privacy
 
-The plugin is instructions only and makes no network requests of its own. Store data comes only through your own store connectors or the files you share, and working files stay in your folder.
+Seller Ops contains written instructions only. It has no server, analytics or telemetry, and sends nothing to Atlas Creative. Store data comes only through your own store connectors or the files you share, and working files stay in your folder.
 
 ## License
 
